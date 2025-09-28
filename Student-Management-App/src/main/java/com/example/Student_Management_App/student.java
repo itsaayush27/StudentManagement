@@ -2,7 +2,7 @@ package com.example.Student_Management_App;
 
 public class student {
 
-    private static String admNo;
+    private static Integer admNo;
     private String name;
    private  int age;
    private String email;
@@ -12,7 +12,7 @@ public class student {
         return admNo;
     }
 
-    public void setAdmNo(String admNo) {
+    public void setAdmNo(Integer admNo) {
         this.admNo = admNo;
     }
 
